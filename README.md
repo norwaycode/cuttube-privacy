@@ -1,4 +1,10 @@
-# CutTube 개인정보 처리 안내
+<h1><img src="docs/readme/icon.png" width="52" alt="" align="center"> CutTube 개인정보 처리 안내</h1>
+
+<p align="center">
+  <a href="docs/readme/screen-1.png"><img src="docs/readme/screen-1.png" width="32%" alt="저장 정보"></a>
+  <a href="docs/readme/screen-2.png"><img src="docs/readme/screen-2.png" width="32%" alt="규칙 관리"></a>
+  <a href="docs/readme/screen-3.png"><img src="docs/readme/screen-3.png" width="32%" alt="영문 안내"></a>
+</p>
 
 ## 기술 스택
 
@@ -14,10 +20,6 @@ CutTube 차단 규칙이 저장되는 위치와 채널을 검색할 때 전송�
 2. 받은 파일을 브라우저로 엽니다.
 3. 위쪽에서 한국어 안내를 읽습니다. 아래로 내리면 영어 안내도 나옵니다.
 
-## 초안 제작 기간
-
-2026-12-03에 처음 게시했습니다. 작성 시작일은 기록에 없어 소요 기간을 확인할 수 없습니다.
-
 ## 업데이트
 
-2026-12-03 첫 게시 이후 안내문 변경은 없습니다.
+- 2026-12-03 · 한국어·영어 개인정보 처리 안내 게시
